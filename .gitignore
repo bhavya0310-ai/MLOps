@@ -1,0 +1,12 @@
+.venv/
+venv/
+.env
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+mlruns/
